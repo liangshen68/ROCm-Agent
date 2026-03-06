@@ -47,9 +47,9 @@ ROCm-Agent/
 
 ## Requirements
 
-- Python with `torch` ROCm build (tested with `torch 2.6.0+rocm6.2.4`).
+- Python with `torch` ROCm build (tested with `torch 2.9.0 + rocm 7.2.0` via `rocm/vllm-dev:rocm7.2_navi_ubuntu22.04_py3.10_pytorch_2.9_vllm_0.14.0rc0` Docker image).
 - ROCm toolchain (`hipcc`).
-- AMD GPU.
+- AMD GPU (tested with Radeon Pro W7900).
 
 ## Quickstart
 
