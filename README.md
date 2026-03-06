@@ -1,4 +1,4 @@
-# ROCm-Agent: Agentic Kernel Optimization for AMD GPUs
+# ROCm-Agent: Agentic RL for AMD GPU Kernel Optimization
 
 This project provides a **working ROCm-native agent prototype** inspired by [CUDA-Agent](https://cuda-agent.github.io/), adapted for AMD GPUs and PyTorch ROCm builds.
 
