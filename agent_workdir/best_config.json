@@ -1,0 +1,124 @@
+{
+  "best_config": 0,
+  "best_config_arm": 0,
+  "best_reward": 2.9379904643528487,
+  "best_config_by_reward": 0,
+  "best_config_by_reward_arm": 0,
+  "best_reward_value": 2.9666882234874654,
+  "device": {
+    "name": "AMD Radeon Graphics",
+    "gcn_arch_name": "gfx1100",
+    "total_memory_mb": 46064,
+    "multiprocessor_count": 48
+  },
+  "trials": [
+    {
+      "config_id": 0,
+      "config": 0,
+      "reward": 2.8098240620520487,
+      "correctness_passed": true,
+      "eager_us": 104.86377514898777,
+      "compile_us": 47.139800107106566,
+      "candidate_us": 25.72615002281964,
+      "candidate_std_us": 4.892494710379438,
+      "speedup_vs_eager": 4.076155003992878,
+      "speedup_vs_compile": 1.832369012280989
+    },
+    {
+      "config_id": 1,
+      "config": 1,
+      "reward": 2.79988424639898,
+      "correctness_passed": true,
+      "eager_us": 104.5917246490717,
+      "compile_us": 47.240300104022026,
+      "candidate_us": 27.28317491710186,
+      "candidate_std_us": 5.459793109164286,
+      "speedup_vs_eager": 3.8335613419943537,
+      "speedup_vs_compile": 1.731481040881737
+    },
+    {
+      "config_id": 2,
+      "config": 2,
+      "reward": 1.9351927868990653,
+      "correctness_passed": true,
+      "eager_us": 106.82675056159496,
+      "compile_us": 47.53632480278611,
+      "candidate_us": 64.77439971640706,
+      "candidate_std_us": 4.1978483259063175,
+      "speedup_vs_eager": 1.6492125134204252,
+      "speedup_vs_compile": 0.733875188514412
+    },
+    {
+      "config_id": 0,
+      "config": 0,
+      "reward": 2.96284146856495,
+      "correctness_passed": true,
+      "eager_us": 106.55175056308508,
+      "compile_us": 47.935025207698345,
+      "candidate_us": 25.981224980205297,
+      "candidate_std_us": 0.9654241651480656,
+      "speedup_vs_eager": 4.101105727088128,
+      "speedup_vs_compile": 1.8449871106623847
+    },
+    {
+      "config_id": 1,
+      "config": 1,
+      "reward": 2.862814015087369,
+      "correctness_passed": true,
+      "eager_us": 106.26170057803392,
+      "compile_us": 48.3017997816205,
+      "candidate_us": 28.030200069770217,
+      "candidate_std_us": 3.8453506038695284,
+      "speedup_vs_eager": 3.7909718915147588,
+      "speedup_vs_compile": 1.7232056732164618
+    },
+    {
+      "config_id": 0,
+      "config": 0,
+      "reward": 2.9379904643528487,
+      "correctness_passed": true,
+      "eager_us": 103.77567578107119,
+      "compile_us": 48.79782507196069,
+      "candidate_us": 24.800174916163087,
+      "candidate_std_us": 1.5378473305194043,
+      "speedup_vs_eager": 4.184473542298977,
+      "speedup_vs_compile": 1.9676403588652733
+    },
+    {
+      "config_id": 1,
+      "config": 1,
+      "reward": 2.9666882234874654,
+      "correctness_passed": true,
+      "eager_us": 103.70464939624071,
+      "compile_us": 48.625574726611376,
+      "candidate_us": 27.582200011238456,
+      "candidate_std_us": 0.9188120824983989,
+      "speedup_vs_eager": 3.7598396557919935,
+      "speedup_vs_compile": 1.7629331491613696
+    },
+    {
+      "config_id": 0,
+      "config": 0,
+      "reward": 2.7928195089263457,
+      "correctness_passed": true,
+      "eager_us": 104.48275003582239,
+      "compile_us": 48.58687482774258,
+      "candidate_us": 25.911174900829792,
+      "candidate_std_us": 5.368289940249268,
+      "speedup_vs_eager": 4.0323432046486,
+      "speedup_vs_compile": 1.8751320622742818
+    },
+    {
+      "config_id": 1,
+      "config": 1,
+      "reward": 2.8264263626021036,
+      "correctness_passed": true,
+      "eager_us": 104.86172512173653,
+      "compile_us": 49.79229997843504,
+      "candidate_us": 27.474225033074617,
+      "candidate_std_us": 4.768801173679099,
+      "speedup_vs_eager": 3.816730954030536,
+      "speedup_vs_compile": 1.8123277333025043
+    }
+  ]
+}

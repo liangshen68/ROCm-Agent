@@ -1,0 +1,122 @@
+{
+  "timestamp_utc": "2026-03-05T22:56:31.956743+00:00",
+  "device": {
+    "name": "AMD Radeon Graphics",
+    "gcn_arch_name": "gfx1100"
+  },
+  "config": {
+    "full_kernelbench": true,
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "max_tasks": 5,
+    "tune_warmup": 1,
+    "tune_iters": 3,
+    "bench_warmup": 1,
+    "bench_iters": 4,
+    "check_trials": 2
+  },
+  "tasks": [
+    {
+      "level": 1,
+      "problem_id": 1,
+      "task_name": "1_Square_matrix_multiplication_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 51750.770568847656,
+      "compile_us": 49943.14670562744,
+      "optimized_us": 49875.579833984375,
+      "optimized_std_us": 361.79925839776126,
+      "speedup_vs_eager": 1.0375973721228913,
+      "speedup_vs_compile": 1.0013547084939758,
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 2,
+      "task_name": "2_Standard_matrix_multiplication_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 73971.80557250977,
+      "compile_us": 70875.08964538574,
+      "optimized_us": 73479.51126098633,
+      "optimized_std_us": 1132.0961775310068,
+      "speedup_vs_eager": 1.0066997494005492,
+      "speedup_vs_compile": 0.9645558119412344,
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 3,
+      "task_name": "3_Batched_matrix_multiplication",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 104491.16325378418,
+      "compile_us": 101558.78067016602,
+      "optimized_us": 102917.28210449219,
+      "optimized_std_us": 1692.727147080523,
+      "speedup_vs_eager": 1.0152926808511522,
+      "speedup_vs_compile": 0.9868000649983462,
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 4,
+      "task_name": "4_Matrix_vector_multiplication_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 34368.90411376953,
+      "compile_us": 33559.26322937012,
+      "optimized_us": 33799.25346374512,
+      "optimized_std_us": 930.4431532518653,
+      "speedup_vs_eager": 1.016853941778195,
+      "speedup_vs_compile": 0.9928995403809014,
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 5,
+      "task_name": "5_Matrix_scalar_multiplication",
+      "optimized_kind": "custom",
+      "selected_config": 1,
+      "correctness_passed": true,
+      "eager_us": 13688.63582611084,
+      "compile_us": 13290.438652038574,
+      "optimized_us": 13867.467403411865,
+      "optimized_std_us": 21.776503501454222,
+      "speedup_vs_eager": 0.9871042366930658,
+      "speedup_vs_compile": 0.9583897524625641,
+      "error": null
+    }
+  ],
+  "aggregates": {
+    "overall": {
+      "num_tasks": 5,
+      "completed_tasks": 5,
+      "timed_tasks": 5,
+      "pass_rate": 1.0,
+      "timed_rate": 1.0,
+      "faster_rate_vs_eager": 0.8,
+      "faster_rate_vs_compile": 0.2,
+      "speedup_vs_eager_geomean": 1.0125776431272995,
+      "speedup_vs_compile_geomean": 0.9806598376621286
+    },
+    "level1": {
+      "num_tasks": 5,
+      "completed_tasks": 5,
+      "timed_tasks": 5,
+      "pass_rate": 1.0,
+      "timed_rate": 1.0,
+      "faster_rate_vs_eager": 0.8,
+      "faster_rate_vs_compile": 0.2,
+      "speedup_vs_eager_geomean": 1.0125776431272995,
+      "speedup_vs_compile_geomean": 0.9806598376621286
+    }
+  }
+}

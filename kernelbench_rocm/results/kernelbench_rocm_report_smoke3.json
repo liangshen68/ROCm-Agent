@@ -1,0 +1,148 @@
+{
+  "timestamp_utc": "2026-03-05T23:11:34.181295+00:00",
+  "device": {
+    "name": "AMD Radeon Graphics",
+    "gcn_arch_name": "gfx1100"
+  },
+  "config": {
+    "full_kernelbench": true,
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "max_tasks": 6,
+    "tune_warmup": 1,
+    "tune_iters": 3,
+    "bench_warmup": 1,
+    "bench_iters": 4,
+    "check_trials": 2,
+    "compile_max_input_elems": 200000000
+  },
+  "tasks": [
+    {
+      "level": 1,
+      "problem_id": 1,
+      "task_name": "1_Square_matrix_multiplication_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 50903.44047546387,
+      "compile_us": 47139.93453979492,
+      "optimized_us": 51531.426429748535,
+      "optimized_std_us": 787.8148702768987,
+      "speedup_vs_eager": 0.9878135344236825,
+      "speedup_vs_compile": 0.9147803157372245,
+      "compile_status": "measured",
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 2,
+      "task_name": "2_Standard_matrix_multiplication_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 72148.04935455322,
+      "compile_us": 65326.52568817139,
+      "optimized_us": 72295.0325012207,
+      "optimized_std_us": 1335.797891073128,
+      "speedup_vs_eager": 0.9979668983942293,
+      "speedup_vs_compile": 0.9036101572686663,
+      "compile_status": "measured",
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 3,
+      "task_name": "3_Batched_matrix_multiplication",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 104114.87197875977,
+      "compile_us": null,
+      "optimized_us": 104670.13549804688,
+      "optimized_std_us": 991.7727917038274,
+      "speedup_vs_eager": 0.9946951103421714,
+      "speedup_vs_compile": null,
+      "compile_status": "skipped_large_input",
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 4,
+      "task_name": "4_Matrix_vector_multiplication_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 34016.30115509033,
+      "compile_us": null,
+      "optimized_us": 33254.56237792969,
+      "optimized_std_us": 604.7086051514895,
+      "speedup_vs_eager": 1.0229062938343219,
+      "speedup_vs_compile": null,
+      "compile_status": "skipped_large_input",
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 5,
+      "task_name": "5_Matrix_scalar_multiplication",
+      "optimized_kind": "custom",
+      "selected_config": 1,
+      "correctness_passed": true,
+      "eager_us": 13675.449848175049,
+      "compile_us": null,
+      "optimized_us": 13878.113746643066,
+      "optimized_std_us": 44.17329542389339,
+      "speedup_vs_eager": 0.9853968700525286,
+      "speedup_vs_compile": null,
+      "compile_status": "skipped_large_input",
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 6,
+      "task_name": "6_Matmul_with_large_K_dimension_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 19302.765369415283,
+      "compile_us": null,
+      "optimized_us": 18889.437675476074,
+      "optimized_std_us": 183.44787295548406,
+      "speedup_vs_eager": 1.0218814186552427,
+      "speedup_vs_compile": null,
+      "compile_status": "skipped_large_input",
+      "error": null
+    }
+  ],
+  "aggregates": {
+    "overall": {
+      "num_tasks": 6,
+      "completed_tasks": 6,
+      "timed_tasks_vs_eager": 6,
+      "timed_tasks_vs_compile": 2,
+      "pass_rate": 1.0,
+      "timed_rate_vs_eager": 1.0,
+      "timed_rate_vs_compile": 0.3333333333333333,
+      "faster_rate_vs_eager": 0.3333333333333333,
+      "faster_rate_vs_compile": 0.0,
+      "speedup_vs_eager_geomean": 1.001662551080774,
+      "speedup_vs_compile_geomean": 0.9091780820992077
+    },
+    "level1": {
+      "num_tasks": 6,
+      "completed_tasks": 6,
+      "timed_tasks_vs_eager": 6,
+      "timed_tasks_vs_compile": 2,
+      "pass_rate": 1.0,
+      "timed_rate_vs_eager": 1.0,
+      "timed_rate_vs_compile": 0.3333333333333333,
+      "faster_rate_vs_eager": 0.3333333333333333,
+      "faster_rate_vs_compile": 0.0,
+      "speedup_vs_eager_geomean": 1.001662551080774,
+      "speedup_vs_compile_geomean": 0.9091780820992077
+    }
+  }
+}

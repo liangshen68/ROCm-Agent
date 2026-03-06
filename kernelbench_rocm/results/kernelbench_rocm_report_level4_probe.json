@@ -1,0 +1,67 @@
+{
+  "timestamp_utc": "2026-03-06T03:02:52.834789+00:00",
+  "device": {
+    "name": "AMD Radeon Graphics",
+    "gcn_arch_name": "gfx1100"
+  },
+  "config": {
+    "full_kernelbench": true,
+    "levels": [
+      4
+    ],
+    "max_tasks": 1,
+    "tune_warmup": 1,
+    "tune_iters": 3,
+    "bench_warmup": 1,
+    "bench_iters": 4,
+    "check_trials": 2,
+    "compile_max_input_elems": 200000000,
+    "correctness_regen_max_input_elems": 50000000
+  },
+  "tasks": [
+    {
+      "level": 4,
+      "problem_id": 1,
+      "task_name": "1_EleutherAI-gpt-neo-2p7B_bs32_seq256",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 17130021.484375,
+      "compile_us": 16498357.91015625,
+      "optimized_us": 17122592.7734375,
+      "optimized_std_us": 2733.3984375,
+      "speedup_vs_eager": 1.0004338543254399,
+      "speedup_vs_compile": 0.9635432044935605,
+      "compile_status": "measured",
+      "error": null
+    }
+  ],
+  "aggregates": {
+    "overall": {
+      "num_tasks": 1,
+      "completed_tasks": 1,
+      "timed_tasks_vs_eager": 1,
+      "timed_tasks_vs_compile": 1,
+      "pass_rate": 1.0,
+      "timed_rate_vs_eager": 1.0,
+      "timed_rate_vs_compile": 1.0,
+      "faster_rate_vs_eager": 1.0,
+      "faster_rate_vs_compile": 0.0,
+      "speedup_vs_eager_geomean": 1.0004338543254399,
+      "speedup_vs_compile_geomean": 0.9635432044935605
+    },
+    "level4": {
+      "num_tasks": 1,
+      "completed_tasks": 1,
+      "timed_tasks_vs_eager": 1,
+      "timed_tasks_vs_compile": 1,
+      "pass_rate": 1.0,
+      "timed_rate_vs_eager": 1.0,
+      "timed_rate_vs_compile": 1.0,
+      "faster_rate_vs_eager": 1.0,
+      "faster_rate_vs_compile": 0.0,
+      "speedup_vs_eager_geomean": 1.0004338543254399,
+      "speedup_vs_compile_geomean": 0.9635432044935605
+    }
+  }
+}

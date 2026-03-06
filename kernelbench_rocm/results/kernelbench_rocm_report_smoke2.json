@@ -1,0 +1,148 @@
+{
+  "timestamp_utc": "2026-03-05T23:10:08.375754+00:00",
+  "device": {
+    "name": "AMD Radeon Graphics",
+    "gcn_arch_name": "gfx1100"
+  },
+  "config": {
+    "full_kernelbench": true,
+    "levels": [
+      1,
+      2,
+      3
+    ],
+    "max_tasks": 6,
+    "tune_warmup": 1,
+    "tune_iters": 3,
+    "bench_warmup": 1,
+    "bench_iters": 4,
+    "check_trials": 2,
+    "compile_max_input_elems": 200000000
+  },
+  "tasks": [
+    {
+      "level": 1,
+      "problem_id": 1,
+      "task_name": "1_Square_matrix_multiplication_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 50940.57655334473,
+      "compile_us": 47421.993255615234,
+      "optimized_us": 51285.84289550781,
+      "optimized_std_us": 1351.0510688922798,
+      "speedup_vs_eager": 0.9932678040825702,
+      "speedup_vs_compile": 0.9246605023580295,
+      "compile_status": "measured",
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 2,
+      "task_name": "2_Standard_matrix_multiplication_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": true,
+      "eager_us": 73699.76997375488,
+      "compile_us": 68111.45401000977,
+      "optimized_us": 74820.59860229492,
+      "optimized_std_us": 1692.855238449122,
+      "speedup_vs_eager": 0.9850197853334782,
+      "speedup_vs_compile": 0.9103302470493818,
+      "compile_status": "measured",
+      "error": null
+    },
+    {
+      "level": 1,
+      "problem_id": 3,
+      "task_name": "3_Batched_matrix_multiplication",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": false,
+      "eager_us": null,
+      "compile_us": null,
+      "optimized_us": null,
+      "optimized_std_us": null,
+      "speedup_vs_eager": null,
+      "speedup_vs_compile": null,
+      "compile_status": "error",
+      "error": "TypeError: unsupported operand type(s) for /: 'NoneType' and 'float'"
+    },
+    {
+      "level": 1,
+      "problem_id": 4,
+      "task_name": "4_Matrix_vector_multiplication_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": false,
+      "eager_us": null,
+      "compile_us": null,
+      "optimized_us": null,
+      "optimized_std_us": null,
+      "speedup_vs_eager": null,
+      "speedup_vs_compile": null,
+      "compile_status": "error",
+      "error": "TypeError: unsupported operand type(s) for /: 'NoneType' and 'float'"
+    },
+    {
+      "level": 1,
+      "problem_id": 5,
+      "task_name": "5_Matrix_scalar_multiplication",
+      "optimized_kind": "custom",
+      "selected_config": 1,
+      "correctness_passed": false,
+      "eager_us": null,
+      "compile_us": null,
+      "optimized_us": null,
+      "optimized_std_us": null,
+      "speedup_vs_eager": null,
+      "speedup_vs_compile": null,
+      "compile_status": "error",
+      "error": "TypeError: unsupported operand type(s) for /: 'NoneType' and 'float'"
+    },
+    {
+      "level": 1,
+      "problem_id": 6,
+      "task_name": "6_Matmul_with_large_K_dimension_",
+      "optimized_kind": "fallback_eager",
+      "selected_config": -1,
+      "correctness_passed": false,
+      "eager_us": null,
+      "compile_us": null,
+      "optimized_us": null,
+      "optimized_std_us": null,
+      "speedup_vs_eager": null,
+      "speedup_vs_compile": null,
+      "compile_status": "error",
+      "error": "TypeError: unsupported operand type(s) for /: 'NoneType' and 'float'"
+    }
+  ],
+  "aggregates": {
+    "overall": {
+      "num_tasks": 6,
+      "completed_tasks": 2,
+      "timed_tasks_vs_eager": 2,
+      "timed_tasks_vs_compile": 2,
+      "pass_rate": 0.3333333333333333,
+      "timed_rate_vs_eager": 0.3333333333333333,
+      "timed_rate_vs_compile": 0.3333333333333333,
+      "faster_rate_vs_eager": 0.0,
+      "faster_rate_vs_compile": 0.0,
+      "speedup_vs_eager_geomean": 0.9891351976125754,
+      "speedup_vs_compile_geomean": 0.9174673964498088
+    },
+    "level1": {
+      "num_tasks": 6,
+      "completed_tasks": 2,
+      "timed_tasks_vs_eager": 2,
+      "timed_tasks_vs_compile": 2,
+      "pass_rate": 0.3333333333333333,
+      "timed_rate_vs_eager": 0.3333333333333333,
+      "timed_rate_vs_compile": 0.3333333333333333,
+      "faster_rate_vs_eager": 0.0,
+      "faster_rate_vs_compile": 0.0,
+      "speedup_vs_eager_geomean": 0.9891351976125754,
+      "speedup_vs_compile_geomean": 0.9174673964498088
+    }
+  }
+}
